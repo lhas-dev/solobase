@@ -1,0 +1,11 @@
+<div class="min-h-screen bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="bg-white rounded-lg shadow-sm p-8">
+      <h1 class="text-4xl font-bold text-gray-900 mb-8">Hello, <%= current_user.name %>!</h1>
+
+      <div>
+        <%= link_to "Invoices", invoices_path, class: "inline-block px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition duration-200" %>
+      </div>
+    </div>
+  </div>
+</div>
