@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  state: MyString
+  context: 
+  expires_at: 2025-10-30 12:49:11
+
+two:
+  user: two
+  state: MyString
+  context: 
+  expires_at: 2025-10-30 12:49:11

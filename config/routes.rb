@@ -6,6 +6,9 @@ Rails.application.routes.draw do
 
   get "dashboard", to: "pages#dashboard"
 
+  # Telegram webhook
+  post "/telegram/webhook", to: "telegram_webhooks#create"
+
   root "pages#home"
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.

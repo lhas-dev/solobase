@@ -23,6 +23,9 @@ gem "bcrypt", "~> 3.1.7"
 # Authentication with Devise [https://github.com/heartcombo/devise]
 gem "devise"
 
+# Telegram Bot API [https://github.com/telegram-bot-rb/telegram-bot]
+gem "telegram-bot-ruby", "~> 2.4"
+
 # Tailwind CSS for styling [https://github.com/rails/tailwindcss-rails]
 gem "tailwindcss-rails"
 

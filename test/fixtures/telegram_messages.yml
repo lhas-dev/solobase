@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  direction: MyString
+  content: MyText
+  message_type: MyString
+  sent_at: 2025-10-30 12:48:46
+
+two:
+  user: two
+  direction: MyString
+  content: MyText
+  message_type: MyString
+  sent_at: 2025-10-30 12:48:46
